@@ -24,3 +24,9 @@ Currently in development.
 ### Session 0 -- July 15, 2026
 Project initialized, dataset downloaded, Repository created, virtual environment configured, dependencies installed, 
 and README drafted.
+
+### Session 1: -- July 15, 2026
+Added Introduction and Methods sections to notebook. Completed Data analysis section including data loading, inspection,
+TotalCharges investigation, and class distribution visualization. Dataset confirmed at 7,043 customers across
+21 columns with a 26.5% churn rate. Identified 11 rows with empty TotalCharges due to zero tenure, to be handled
+in preprocessing.
