@@ -21,12 +21,20 @@ Currently in development.
 
 ## Development Log
 
-### Session 0 -- July 15, 2026
+### Session 0: Project Setup
+**Date:** July 15, 2026
 Project initialized, dataset downloaded, Repository created, virtual environment configured, dependencies installed, 
 and README drafted.
 
-### Session 1: -- July 15, 2026
+### Session 1: Exploratory Data Analysis
+**Date:** July 15, 2026
 Added Introduction and Methods sections to notebook. Completed Data analysis section including data loading, inspection,
 TotalCharges investigation, and class distribution visualization. Dataset confirmed at 7,043 customers across
 21 columns with a 26.5% churn rate. Identified 11 rows with empty TotalCharges due to zero tenure, to be handled
 in preprocessing.
+
+### Session 2: Preprocessing
+**Date:** July 16, 2026
+Completed Data Preprocessing section. Dropped *customerID*, fixed *TotalCharges*, encoded target and categorical 
+features, scaled numerical features, split data 80/20, and applied SMOTE to balance training set 
+(4,138 churned vs 4,138 not churned).
