@@ -5,8 +5,9 @@ Built as an ML portfolio project targeting industry applications in customer ana
 
 ## Overview
 
-This project builds an end-to-end machine learning pipeline to predict customer churn for a telecom company.
-Currently in development.
+This project builds a machine learning pipeline to predict customer churn for a telecom company using the IBM Telco
+Customer Churn dataset. Three models are trained and compared, with Logistic Regression selected as the best performer
+based on recall. SHAP values are used to interpret the model's predictions and identify the key drivers of churn risk.
 
 ## Dataset
 
@@ -17,7 +18,7 @@ Currently in development.
 ## Environment
 
 - **Python 3.12**
-- **Libraries:** pandas, numpy, matplotlib, seaborn, scikit-learn, xgboost, shap, imbalanced-learn
+- **Libraries:** pandas, matplotlib, seaborn, scikit-learn, xgboost, shap, imbalanced-learn
 
 ## Development Log
 
@@ -38,3 +39,10 @@ in preprocessing.
 Completed Data Preprocessing section. Dropped *customerID*, fixed *TotalCharges*, encoded target and categorical 
 features, scaled numerical features, split data 80/20, and applied SMOTE to balance training set 
 (4,138 churned vs 4,138 not churned).
+
+### Session 3: Modeling, Training, and Results
+**Date:** July 17, 2026
+Completed Models & Training section. Trained Logistic Regression, Random Forest, and XGBoost. Logistic Regression 
+selected as best model with ROC-AUC of 0.8492 and recall of 0.76 on churned customers. Added SHAP interpretability 
+with bar and waterfall plots. Completed all written sections including Abstract, Results, Discussion, and Conclusion.
+Updated README
